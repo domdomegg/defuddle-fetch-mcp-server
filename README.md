@@ -54,7 +54,7 @@ To add it to Claude Desktop, run `npm run build` then add the following configur
     "defuddle-fetch": {
       "command": "node",
       "args": [
-        "/path/to/clone/defuddle-fetch-mcp-server/dist/index.js"
+        "/path/to/clone/defuddle-fetch-mcp-server/dist/src/index.js"
       ]
     }
   }
