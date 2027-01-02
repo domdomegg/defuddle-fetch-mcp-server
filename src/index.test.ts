@@ -90,7 +90,7 @@ describe('Dependencies Integration', () => {
 
 describe('Parameter Schema Validation', () => {
 	const createSchema = () => z.object({
-		url: z.string().url().describe('URL to fetch'),
+		url: z.url().describe('URL to fetch'),
 		max_length: z.number().int().positive().optional().default(5000).describe('Maximum number of characters to return'),
 		start_index: z.number().int().min(0).optional().default(0).describe('Start content from this character index'),
 		raw: z.boolean().optional().default(false).describe('Get raw content without markdown conversion'),
