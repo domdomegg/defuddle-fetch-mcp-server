@@ -5,7 +5,9 @@ import {StdioServerTransport} from '@modelcontextprotocol/sdk/server/stdio.js';
 import {z} from 'zod';
 import {JSDOM} from 'jsdom';
 import {Defuddle} from 'defuddle/node';
-import packageJson from '../package.json' with { type: 'json' };
+import {createRequire} from 'node:module';
+
+const packageJson = createRequire(import.meta.url)('../package.json') as {version: string};
 
 const server = new McpServer({
 	name: 'defuddle-fetch-mcp-server',
