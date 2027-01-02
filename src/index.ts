@@ -20,7 +20,7 @@ server.registerTool(
 		title: 'Fetch URL',
 		description: 'Fetches a URL from the internet and extracts its contents as clean, readable text using Defuddle',
 		inputSchema: {
-			url: z.string().url().describe('URL to fetch'),
+			url: z.url().describe('URL to fetch'),
 			max_length: z.number().int().positive().optional().default(5000).describe('Maximum number of characters to return'),
 			start_index: z.number().int().min(0).optional().default(0).describe('Start content from this character index'),
 			raw: z.boolean().optional().default(false).describe('Get raw content without markdown conversion'),
